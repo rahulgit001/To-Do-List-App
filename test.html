@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <input type="number" id="age" value="18">
+  <button onclick="myFunction()">ckick me</button>
+  <p id="demo"></p>
+  <script>
+    function myFunction() {
+      let num;
+      let age = Number(document.getElementById("age").value);
+      if (isNaN(age)) {
+        num = "input number";
+      }else{
+        num = (age < 18) ? "to yount" : "old";
+      }
+      document.getElementById("demo").innerHTML = num + "to vot"
+    }
+  </script>
+</body>
+</html>
